@@ -1,0 +1,42 @@
+{
+  "name": "saas-template",
+  "version": "0.1.0",
+  "description": "Production-grade SaaS boilerplate with Next.js 15, Turborepo, and Feature-Sliced Design",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brgv-code/saas-template.git"
+  },
+  "keywords": [
+    "nextjs",
+    "saas",
+    "boilerplate",
+    "turborepo",
+    "typescript",
+    "supabase",
+    "stripe",
+    "ai",
+    "template"
+  ],
+  "author": "Bhargav Venkatesh Babu",
+  "license": "MIT",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "type-check": "turbo run type-check"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "prettier": "^3.2.5",
+    "turbo": "^2.0.0",
+    "typescript": "^5.3.3"
+  },
+  "packageManager": "pnpm@8.15.0",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
+

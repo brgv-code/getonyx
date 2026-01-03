@@ -1,0 +1,132 @@
+# SaaS Template - Cursor Rules
+
+## Architecture Principles
+
+### 1. Feature-Sliced Design Pattern
+- All features must be organized in `src/features/` directory
+- Each feature follows a strict structure:
+  - `components/`: UI components specific to this feature
+  - `actions.ts`: Server Actions (thin controllers) - ONLY handles auth checks and input parsing
+  - `services/`: Business logic & workflows - Contains DB queries, AI tool calls, and heavy lifting
+  - `hooks/`: Custom React hooks
+  - `types.ts`: Feature-specific TypeScript types
+
+### 2. Server Actions Pattern
+- Server Actions (`actions.ts`) are THIN CONTROLLERS:
+  - ✅ Parse and validate input using Zod
+  - ✅ Perform authentication checks
+  - ✅ Call service layer functions
+  - ❌ NEVER contain direct database queries
+  - ❌ NEVER contain business logic
+  - ❌ NEVER contain AI tool calls directly
+
+### 3. Service Layer Pattern
+- Services (`services/`) contain ALL business logic:
+  - ✅ Database queries (using Supabase client)
+  - ✅ AI tool calls and agentic workflows
+  - ✅ External API calls
+  - ✅ Complex business workflows
+  - ✅ Data transformations
+
+### 4. AI Integration
+- AI prompts should live in `packages/ai/src/prompts/`
+- AI tools should be defined in `packages/ai/src/tools/`
+- Import and use tools from `@saas-template/ai` package
+- Never hardcode prompts in feature code
+
+### 5. Database Access
+- Always use `@saas-template/database` package
+- Use `createServerClient` for server-side operations
+- Use `createClient` for client-side operations (if needed)
+- Type all database operations using the Database type from the package
+
+### 6. Environment Variables
+- All env vars must be validated in `src/env.mjs` using Zod
+- Use `@t3-oss/env-nextjs` for type-safe env access
+- Never access `process.env` directly in application code
+
+### 7. Shared Packages
+- `@saas-template/ui`: Shared UI components (Shadcn/UI)
+- `@saas-template/database`: Supabase client and types
+- `@saas-template/ai`: AI SDK configuration and tools
+- `@saas-template/storage`: Cloudflare R2/S3 upload logic
+- `@saas-template/email`: Resend email integration
+- `@saas-template/config`: Shared ESLint, TypeScript, Tailwind configs
+
+### 8. Code Organization
+- Keep features self-contained
+- Share code through packages, not direct imports between features
+- Use TypeScript strict mode
+- Follow ESLint rules from `@saas-template/config`
+
+### 9. Error Handling
+- Services should throw descriptive errors
+- Server Actions should catch service errors and return user-friendly messages
+- Use Zod for input validation
+
+### 10. Testing Considerations
+- Services should be pure functions (easily testable)
+- Server Actions should be thin (minimal logic to test)
+- Mock external dependencies in tests
+
+## Example Feature Structure
+
+```
+src/features/example/
+├── components/
+│   └── example-component.tsx
+├── services/
+│   └── example-service.ts
+├── actions.ts
+├── hooks/
+│   └── use-example.ts
+└── types.ts
+```
+
+## Example Server Action
+
+```typescript
+"use server";
+
+import { z } from "zod";
+import { exampleService } from "./services/example-service";
+import { createServerClient } from "@saas-template/database";
+import { cookies } from "next/headers";
+
+const inputSchema = z.object({
+  data: z.string(),
+});
+
+export async function exampleAction(input: z.infer<typeof inputSchema>) {
+  // 1. Parse and validate
+  const parsed = inputSchema.parse(input);
+  
+  // 2. Auth check
+  const cookieStore = await cookies();
+  const supabase = createServerClient(cookieStore);
+  const { data: { user } } = await supabase.auth.getUser();
+  if (!user) throw new Error("Unauthorized");
+  
+  // 3. Call service
+  return await exampleService({ userId: user.id, data: parsed.data });
+}
+```
+
+## Example Service
+
+```typescript
+import { createClient } from "@saas-template/database";
+
+export async function exampleService({ userId, data }: { userId: string; data: string }) {
+  const supabase = createClient();
+  
+  // Business logic here
+  const { data: result, error } = await supabase
+    .from("table")
+    .insert({ user_id: userId, data });
+  
+  if (error) throw new Error(error.message);
+  return result;
+}
+```
+
