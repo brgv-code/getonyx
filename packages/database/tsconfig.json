@@ -1,5 +1,5 @@
 {
-  "extends": "@saas-template/config/typescript/base.json",
+  "extends": "@getonyx/config/typescript/base.json",
   "compilerOptions": {
     "outDir": "./dist",
     "rootDir": "./src"

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Button, Card, CardContent, CardDescription, CardHeader, CardTitle, Badge } from "@saas-template/ui";
+import { Button, Card, CardContent, CardDescription, CardHeader, CardTitle, Badge } from "@getonyx/ui";
 import {
   testDatabaseConnection,
   testAIGeneration,

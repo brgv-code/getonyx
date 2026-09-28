@@ -1,6 +1,6 @@
 import { streamText } from "ai";
-import { model, systemPrompts, webSearchTool } from "@saas-template/ai";
-import { createServerClient } from "@saas-template/database";
+import { model, systemPrompts, webSearchTool } from "@getonyx/ai";
+import { createServerClient } from "@getonyx/database";
 import { cookies } from "next/headers";
 
 export async function POST(req: Request) {

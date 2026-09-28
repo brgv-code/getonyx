@@ -1,5 +1,5 @@
 {
-  "name": "@saas-template/web",
+  "name": "@getonyx/web",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -10,11 +10,11 @@
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
-    "@saas-template/ai": "workspace:*",
-    "@saas-template/database": "workspace:*",
-    "@saas-template/email": "workspace:*",
-    "@saas-template/storage": "workspace:*",
-    "@saas-template/ui": "workspace:*",
+    "@getonyx/ai": "workspace:*",
+    "@getonyx/database": "workspace:*",
+    "@getonyx/email": "workspace:*",
+    "@getonyx/storage": "workspace:*",
+    "@getonyx/ui": "workspace:*",
     "@supabase/ssr": "^0.1.0",
     "ai": "^3.0.0",
     "next": "^15.0.0",
@@ -25,7 +25,7 @@
     "@t3-oss/env-nextjs": "^0.7.1"
   },
   "devDependencies": {
-    "@saas-template/config": "workspace:*",
+    "@getonyx/config": "workspace:*",
     "@types/node": "^20.11.0",
     "@types/react": "^18.2.48",
     "@types/react-dom": "^18.2.18",

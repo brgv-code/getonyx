@@ -2,7 +2,7 @@
 
 import { z } from "zod";
 import { createCheckoutSession } from "./services/checkout-service";
-import { createServerClient } from "@saas-template/database";
+import { createServerClient } from "@getonyx/database";
 import { cookies } from "next/headers";
 
 const checkoutInputSchema = z.object({

@@ -1,5 +1,5 @@
 import { streamText } from "ai";
-import { model, systemPrompts, webSearchTool } from "@saas-template/ai";
+import { model, systemPrompts, webSearchTool } from "@getonyx/ai";
 import type { Message } from "../types";
 
 export interface ChatServiceOptions {

@@ -2,11 +2,11 @@
 const nextConfig = {
   reactStrictMode: true,
   transpilePackages: [
-    "@saas-template/ui",
-    "@saas-template/database",
-    "@saas-template/ai",
-    "@saas-template/storage",
-    "@saas-template/email",
+    "@getonyx/ui",
+    "@getonyx/database",
+    "@getonyx/ai",
+    "@getonyx/storage",
+    "@getonyx/email",
   ],
 };
 

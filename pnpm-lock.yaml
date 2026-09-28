@@ -23,7 +23,7 @@ importers:
 
   apps/marketing:
     dependencies:
-      '@saas-template/ui':
+      '@getonyx/ui':
         specifier: workspace:*
         version: link:../../packages/ui
       next:
@@ -36,7 +36,7 @@ importers:
         specifier: ^18.2.0
         version: 18.3.1(react@18.3.1)
     devDependencies:
-      '@saas-template/config':
+      '@getonyx/config':
         specifier: workspace:*
         version: link:../../packages/config
       '@types/node':
@@ -72,19 +72,19 @@ importers:
 
   apps/web:
     dependencies:
-      '@saas-template/ai':
+      '@getonyx/ai':
         specifier: workspace:*
         version: link:../../packages/ai
-      '@saas-template/database':
+      '@getonyx/database':
         specifier: workspace:*
         version: link:../../packages/database
-      '@saas-template/email':
+      '@getonyx/email':
         specifier: workspace:*
         version: link:../../packages/email
-      '@saas-template/storage':
+      '@getonyx/storage':
         specifier: workspace:*
         version: link:../../packages/storage
-      '@saas-template/ui':
+      '@getonyx/ui':
         specifier: workspace:*
         version: link:../../packages/ui
       '@supabase/ssr':
@@ -112,7 +112,7 @@ importers:
         specifier: ^3.22.4
         version: 3.25.76
     devDependencies:
-      '@saas-template/config':
+      '@getonyx/config':
         specifier: workspace:*
         version: link:../../packages/config
       '@types/node':
@@ -155,7 +155,7 @@ importers:
         specifier: ^3.22.4
         version: 3.25.76
     devDependencies:
-      '@saas-template/config':
+      '@getonyx/config':
         specifier: workspace:*
         version: link:../config
       typescript:
@@ -192,7 +192,7 @@ importers:
         specifier: ^2.39.0
         version: 2.89.0
     devDependencies:
-      '@saas-template/config':
+      '@getonyx/config':
         specifier: workspace:*
         version: link:../config
       typescript:
@@ -208,7 +208,7 @@ importers:
         specifier: ^3.2.0
         version: 3.5.0(react-dom@18.3.1)(react@18.3.1)
     devDependencies:
-      '@saas-template/config':
+      '@getonyx/config':
         specifier: workspace:*
         version: link:../config
       '@types/react':
@@ -227,7 +227,7 @@ importers:
         specifier: ^3.490.0
         version: 3.962.0
     devDependencies:
-      '@saas-template/config':
+      '@getonyx/config':
         specifier: workspace:*
         version: link:../config
       typescript:
@@ -249,7 +249,7 @@ importers:
         specifier: ^1.0.4
         version: 1.3.3(@types/react-dom@18.3.7)(@types/react@18.3.27)(react-dom@18.3.1)(react@18.3.1)
       '@radix-ui/react-dialog':
-        specifier: ^1.0.5
+        specifier: ^1.1.15
         version: 1.1.15(@types/react-dom@18.3.7)(@types/react@18.3.27)(react-dom@18.3.1)(react@18.3.1)
       '@radix-ui/react-dropdown-menu':
         specifier: ^2.0.6
@@ -278,6 +278,9 @@ importers:
       '@radix-ui/react-toast':
         specifier: ^1.1.5
         version: 1.2.15(@types/react-dom@18.3.7)(@types/react@18.3.27)(react-dom@18.3.1)(react@18.3.1)
+      canvas-confetti:
+        specifier: ^1.9.4
+        version: 1.9.4
       class-variance-authority:
         specifier: ^0.7.0
         version: 0.7.1
@@ -294,9 +297,12 @@ importers:
         specifier: ^1.0.7
         version: 1.0.7(tailwindcss@3.4.19)
     devDependencies:
-      '@saas-template/config':
+      '@getonyx/config':
         specifier: workspace:*
         version: link:../config
+      '@types/canvas-confetti':
+        specifier: ^1.9.0
+        version: 1.9.0
       '@types/react':
         specifier: ^18.2.48
         version: 18.3.27
@@ -3729,6 +3735,10 @@ packages:
     dev: true
     optional: true
 
+  /@types/canvas-confetti@1.9.0:
+    resolution: {integrity: sha512-aBGj/dULrimR1XDZLtG9JwxX1b4HPRF6CX9Yfwh3NvstZEm1ZL7RBnel4keCPSqs1ANRu1u2Aoz9R+VmtjYuTg==}
+    dev: true
+
   /@types/cors@2.8.19:
     resolution: {integrity: sha512-mFNylyeyqN93lfe/9CSxOGREz8cpzAhH+E93xJ4xWQf62V8sQ/24reV2nyzUWM6H6Xji+GGHpkbLe7pVoUEskg==}
     dependencies:
@@ -4524,6 +4534,10 @@ packages:
 
   /caniuse-lite@1.0.30001762:
     resolution: {integrity: sha512-PxZwGNvH7Ak8WX5iXzoK1KPZttBXNPuaOvI2ZYU7NrlM+d9Ov+TUvlLOBNGzVXAntMSMMlJPd+jY6ovrVjSmUw==}
+
+  /canvas-confetti@1.9.4:
+    resolution: {integrity: sha512-yxQbJkAVrFXWNbTUjPqjF7G+g6pDotOUHGbkZq2NELZUMDpiJ85rIEazVb8GTaAptNW2miJAXbs1BtioA251Pw==}
+    dev: false
 
   /chalk@4.1.2:
     resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import "@saas-template/ui/src/styles/globals.css";
+import "@getonyx/ui/src/styles/globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
 

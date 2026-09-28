@@ -1,6 +1,6 @@
 "use client";
 
-import { createBrowserClient } from "@saas-template/database";
+import { createBrowserClient } from "@getonyx/database";
 
 export function getSupabaseBrowserClient() {
   return createBrowserClient();

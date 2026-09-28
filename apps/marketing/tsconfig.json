@@ -1,5 +1,5 @@
 {
-  "extends": "@saas-template/config/typescript/nextjs.json",
+  "extends": "@getonyx/config/typescript/nextjs.json",
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {

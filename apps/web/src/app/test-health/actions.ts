@@ -1,9 +1,9 @@
 "use server";
 
-import { createClient } from "@saas-template/database";
-import { model } from "@saas-template/ai";
+import { createClient } from "@getonyx/database";
+import { model } from "@getonyx/ai";
 import { generateText } from "ai";
-import { createStorageClient, uploadBuffer } from "@saas-template/storage";
+import { createStorageClient, uploadBuffer } from "@getonyx/storage";
 import { env } from "@/env.mjs";
 
 export interface TestResult {

@@ -1,4 +1,4 @@
-const baseConfig = require("@saas-template/config/eslint/next.js");
+const baseConfig = require("@getonyx/config/eslint/next.js");
 
 module.exports = {
   ...baseConfig,

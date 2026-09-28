@@ -1,5 +1,5 @@
 {
-  "name": "@saas-template/storage",
+  "name": "@getonyx/storage",
   "version": "0.1.0",
   "private": true,
   "main": "./src/index.ts",
@@ -12,7 +12,7 @@
     "@aws-sdk/client-s3": "^3.490.0"
   },
   "devDependencies": {
-    "@saas-template/config": "workspace:*",
+    "@getonyx/config": "workspace:*",
     "typescript": "^5.3.3"
   }
 }

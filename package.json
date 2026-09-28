@@ -1,11 +1,11 @@
 {
-  "name": "saas-template",
+  "name": "onyx",
   "version": "0.1.0",
   "description": "Production-grade SaaS boilerplate with Next.js 15, Turborepo, and Feature-Sliced Design",
   "private": false,
   "repository": {
     "type": "git",
-    "url": "https://github.com/brgv-code/saas-template.git"
+    "url": "https://github.com/brgv-code/getonyx.git"
   },
   "keywords": [
     "nextjs",

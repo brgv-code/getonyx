@@ -1,5 +1,5 @@
 {
-  "name": "@saas-template/email",
+  "name": "@getonyx/email",
   "version": "0.1.0",
   "private": true,
   "main": "./src/index.ts",
@@ -13,7 +13,7 @@
     "@react-email/components": "^0.0.15"
   },
   "devDependencies": {
-    "@saas-template/config": "workspace:*",
+    "@getonyx/config": "workspace:*",
     "@types/react": "^18.2.48",
     "react": "^18.2.0",
     "typescript": "^5.3.3"

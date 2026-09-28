@@ -14,4 +14,4 @@ export {
 } from "./components/card";
 export { Badge, badgeVariants } from "./components/badge";
 export type { BadgeProps } from "./components/badge";
-
+export { fireConfetti } from "./components/confetti";

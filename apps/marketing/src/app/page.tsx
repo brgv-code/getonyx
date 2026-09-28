@@ -1,4 +1,4 @@
-import { Button } from "@saas-template/ui";
+import { Button } from "@getonyx/ui";
 import Link from "next/link";
 
 export default function LandingPage() {

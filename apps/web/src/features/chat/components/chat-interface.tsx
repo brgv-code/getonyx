@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Button } from "@saas-template/ui";
+import { Button } from "@getonyx/ui";
 import type { Message } from "../types";
 
 export function ChatInterface() {

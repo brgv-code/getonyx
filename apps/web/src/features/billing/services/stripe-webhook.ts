@@ -1,5 +1,5 @@
 import Stripe from "stripe";
-import { createClient } from "@saas-template/database";
+import { createClient } from "@getonyx/database";
 
 export const stripeWebhookService = {
   async handleEvent(event: Stripe.Event) {

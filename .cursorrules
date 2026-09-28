@@ -31,11 +31,11 @@
 ### 4. AI Integration
 - AI prompts should live in `packages/ai/src/prompts/`
 - AI tools should be defined in `packages/ai/src/tools/`
-- Import and use tools from `@saas-template/ai` package
+- Import and use tools from `@getonyx/ai` package
 - Never hardcode prompts in feature code
 
 ### 5. Database Access
-- Always use `@saas-template/database` package
+- Always use `@getonyx/database` package
 - Use `createServerClient` for server-side operations
 - Use `createClient` for client-side operations (if needed)
 - Type all database operations using the Database type from the package
@@ -46,18 +46,18 @@
 - Never access `process.env` directly in application code
 
 ### 7. Shared Packages
-- `@saas-template/ui`: Shared UI components (Shadcn/UI)
-- `@saas-template/database`: Supabase client and types
-- `@saas-template/ai`: AI SDK configuration and tools
-- `@saas-template/storage`: Cloudflare R2/S3 upload logic
-- `@saas-template/email`: Resend email integration
-- `@saas-template/config`: Shared ESLint, TypeScript, Tailwind configs
+- `@getonyx/ui`: Shared UI components (Shadcn/UI)
+- `@getonyx/database`: Supabase client and types
+- `@getonyx/ai`: AI SDK configuration and tools
+- `@getonyx/storage`: Cloudflare R2/S3 upload logic
+- `@getonyx/email`: Resend email integration
+- `@getonyx/config`: Shared ESLint, TypeScript, Tailwind configs
 
 ### 8. Code Organization
 - Keep features self-contained
 - Share code through packages, not direct imports between features
 - Use TypeScript strict mode
-- Follow ESLint rules from `@saas-template/config`
+- Follow ESLint rules from `@getonyx/config`
 
 ### 9. Error Handling
 - Services should throw descriptive errors
@@ -90,7 +90,7 @@ src/features/example/
 
 import { z } from "zod";
 import { exampleService } from "./services/example-service";
-import { createServerClient } from "@saas-template/database";
+import { createServerClient } from "@getonyx/database";
 import { cookies } from "next/headers";
 
 const inputSchema = z.object({
@@ -115,7 +115,7 @@ export async function exampleAction(input: z.infer<typeof inputSchema>) {
 ## Example Service
 
 ```typescript
-import { createClient } from "@saas-template/database";
+import { createClient } from "@getonyx/database";
 
 export async function exampleService({ userId, data }: { userId: string; data: string }) {
   const supabase = createClient();

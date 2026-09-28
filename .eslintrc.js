@@ -1,5 +1,5 @@
 module.exports = {
   root: true,
-  extends: ["@saas-template/config/eslint/base.js"],
+  extends: ["@getonyx/config/eslint/base.js"],
 };
 

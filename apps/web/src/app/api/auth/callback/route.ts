@@ -1,4 +1,4 @@
-import { createServerClient } from "@saas-template/database";
+import { createServerClient } from "@getonyx/database";
 import { NextResponse, type NextRequest } from "next/server";
 
 export async function GET(request: NextRequest) {

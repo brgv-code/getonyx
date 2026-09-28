@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { tool } from "ai";
-import type { SupabaseClient } from "@saas-template/database";
+import type { SupabaseClient } from "@getonyx/database";
 
 export function createDatabaseQueryTool(supabase: SupabaseClient) {
   return tool({
